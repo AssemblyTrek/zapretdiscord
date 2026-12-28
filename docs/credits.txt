@@ -1,0 +1,15 @@
+AssemblyTrek — владелец текущего репозитория
+AssemblyTrek — издатель текущего Release
+AssemblyTrek — владелец сайта документации
+AssemblyTrek — стратегия general.bat
+AssemblyTrek — стратегия general (ALT).bat
+AssemblyTrek — стратегия general (ALT2).bat
+AssemblyTrek — стратегия general (ALT3).bat
+AssemblyTrek — стратегия general (ALT4).bat
+AssemblyTrek — стратегия general (ALT5).bat
+AssemblyTrek — стратегия general (ALT6).bat
+AssemblyTrek — стратегия general (ALT7).bat
+AssemblyTrek — стратегия general (ALT8).bat
+AssemblyTrek — стратегия general (ALT9).bat
+AssemblyTrek — стратегия general (ALT10).bat
+AssemblyTrek — стратегия general (ALT11).bat
